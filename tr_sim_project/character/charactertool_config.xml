@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<ToolConfig target="CharacterTool" version="1.0.0.0">
+    <Option name="ViewSize:opt.TreeViewlength" type="float" value="0.240000" />
+    <Option name="ViewSize:opt.ViewWndLength" type="float" value="0.680000" />
+    <Option name="folder:opt.NoticeFolderChanged" type="int" value="0" />
+    <Option name="path:opt.SoundFilePath" type="string" value="F:\0-talesrunner-work\0 - effect\[20140424]-중국노동절-로봇\sound\robot_move" />
+    <Option name="perf:opt.ReadBasePartsOnly" type="int" value="0" />
+</ToolConfig>

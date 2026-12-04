@@ -1,0 +1,66 @@
+#
+# 맵 설정 파일.
+#
+
+# 맵타입
+type = DRHell
+
+# 맵번호.
+Number = 10-06
+
+# 바퀴수.
+NumLaps = 3
+
+# 난이도 (별1개 -> 10)
+difficulty = 120
+
+name = Block Hell Forever
+shortname = Block Hell Forever
+direction = vert
+start_direction = forward
+
+# 맵선택UI에서 맵 소개
+<begin introduction>
+Let's run on blocks!!
+Dr. Hell crafted this challenging map.
+The blocks will keep moving up and down,
+and you need to complete three whole laps!
+This is recommended for pro users only!
+<end>
+
+# 맵선택UI에서 맵선택 조건
+<begin warningMsg>
+<color=ffffff>Playable in Pro Channel
+(Item Mode OFF)</color>
+<end>
+
+onlyspeedmode = true
+
+<begin desc>
+Let's run on blocks!!
+Dr. Hell crafted this challenging map.
+The blocks will keep moving up and down,
+and you need to complete three whole laps!
+This is recommended for pro users only!
+<end>
+
+# 타임어택 가능?
+EnableTimeAttack = true
+
+# 질주 거리 계산용 비율 (기본 1.0, 값이 커질수록 질주 거리가 커진다.)
+racelengthmulti = 1.0
+
+
+loadingguifilename = Loading_ment_Drhell
+
+
+<begin loadingment>
+[2024 SPRING GLOBAL TR TALES CUP]
+This time we are going to play the Block Hell Forever Map!
+Everyone should run hard~!!!
+<end>
+
+rainbowleaguemap = 5,6,7,8
+
+# 위치 저장 가능 맵
+returnpointenable = true

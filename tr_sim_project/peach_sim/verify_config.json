@@ -1,0 +1,219 @@
+{
+  "config_fields": [
+    [
+      "gravity",
+      11000.0,
+      "units/s^2",
+      "downward acceleration"
+    ],
+    [
+      "max_fall_speed",
+      16000.0,
+      "units/s",
+      "terminal fall speed"
+    ],
+    [
+      "radius",
+      90.0,
+      "units",
+      "capsule radius"
+    ],
+    [
+      "height",
+      320.0,
+      "units",
+      "standing capsule height"
+    ],
+    [
+      "slide_height",
+      170.0,
+      "units",
+      "sliding capsule height"
+    ],
+    [
+      "max_speed",
+      4200.0,
+      "units/s",
+      "run speed cap"
+    ],
+    [
+      "ground_accel",
+      26000.0,
+      "units/s^2",
+      "ground acceleration"
+    ],
+    [
+      "air_accel",
+      9000.0,
+      "units/s^2",
+      "air acceleration"
+    ],
+    [
+      "ground_friction",
+      11.0,
+      "1/s",
+      "ground velocity decay"
+    ],
+    [
+      "air_drag",
+      0.3499999940395355,
+      "1/s",
+      "air velocity decay"
+    ],
+    [
+      "turn_rate",
+      18.0,
+      "rad/s",
+      "facing rotation speed"
+    ],
+    [
+      "jump_speed",
+      3000.0,
+      "units/s",
+      "first jump impulse"
+    ],
+    [
+      "double_jump_speed",
+      2800.0,
+      "units/s",
+      "second jump impulse"
+    ],
+    [
+      "max_jumps",
+      2,
+      "count",
+      "jumps per airtime"
+    ],
+    [
+      "dash_speed",
+      9000.0,
+      "units/s",
+      "dash horizontal speed"
+    ],
+    [
+      "dash_duration",
+      0.18000000715255737,
+      "s",
+      "dash active time"
+    ],
+    [
+      "dash_cooldown",
+      0.8500000238418579,
+      "s",
+      "dash cooldown"
+    ],
+    [
+      "slide_min_speed",
+      5600.0,
+      "units/s",
+      "slide entry boost"
+    ],
+    [
+      "slide_duration",
+      0.699999988079071,
+      "s",
+      "slide active time"
+    ],
+    [
+      "slide_friction",
+      2.200000047683716,
+      "1/s",
+      "slide decay"
+    ],
+    [
+      "step_height",
+      130.0,
+      "units",
+      "max step-up"
+    ],
+    [
+      "snap_distance",
+      220.0,
+      "units",
+      "ground snap reach"
+    ],
+    [
+      "max_slope_deg",
+      55.0,
+      "deg",
+      "walkable slope limit"
+    ],
+    [
+      "fixed_dt",
+      0.004166666883975267,
+      "s",
+      "fixed physics timestep"
+    ],
+    [
+      "checkpoint_radius",
+      3000.0,
+      "units",
+      "gate trigger radius"
+    ],
+    [
+      "finish_radius",
+      3200.0,
+      "units",
+      "finish trigger radius"
+    ]
+  ],
+  "derived": {
+    "jump_apex_units": 409.09090909090907,
+    "jump_apex_m": 2.2727272727272725,
+    "double_jump_apex_units": 356.3636363636364,
+    "air_time_s": 0.5454545454545454,
+    "dash_distance_units": 1620.0000643730164,
+    "dash_distance_m": 9.000000357627869,
+    "time_to_max_speed_s": 0.16153846153846155,
+    "slide_distance_units": 1999.7571569272543,
+    "slide_distance_m": 11.109761982929191,
+    "capsule_diameter_units": 180.0,
+    "capsule_height_m": 1.7777777777777777,
+    "units_per_meter": 180.0,
+    "gravity_m_s2": 61.111111111111114,
+    "max_speed_m_s": 23.333333333333332,
+    "jump_speed_m_s": 16.666666666666668
+  },
+  "checks": [
+    [
+      "jump apex clears step height",
+      true
+    ],
+    [
+      "jump apex > half capsule height",
+      true
+    ],
+    [
+      "time to max speed < 0.30 s",
+      true
+    ],
+    [
+      "dash distance > 2 radii",
+      true
+    ],
+    [
+      "slide travels forward",
+      true
+    ],
+    [
+      "max slope is walkable range",
+      true
+    ],
+    [
+      "checkpoint radius < half min gate spacing",
+      true
+    ],
+    [
+      "fixed_dt is small (<=1/120)",
+      true
+    ],
+    [
+      "slide_height < height",
+      true
+    ],
+    [
+      "double jump apex positive",
+      true
+    ]
+  ]
+}

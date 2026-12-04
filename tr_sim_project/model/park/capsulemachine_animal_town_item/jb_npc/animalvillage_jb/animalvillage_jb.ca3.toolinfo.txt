@@ -1,0 +1,7 @@
+[Part Folder]
+003_face {
+jb_face_003.pt1
+jb_face_002.pt1
+}
+
+[Animation Folder]

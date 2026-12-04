@@ -1,0 +1,78 @@
+#
+# 맵 설정 파일.
+#
+
+# 맵타입
+type = hardcoretraning
+userdatafilepath = map_s2/revolution_league_2205.userdata
+
+# 맵번호.
+Number = 710-06
+
+# 바퀴수.
+NumLaps = 3
+
+# 난이도 (별1개 -> 10)
+difficulty = 150
+
+name = True Cube Hell
+shortname = True Cube Hell
+direction = vert
+start_direction = forward
+
+# 맵선택UI에서 맵 소개
+<begin introduction>
+Let's forget about the previous difficulty levels.
+This map is designed for exceptionally skilled players.
+It's Dr. Hell's masterpiece, and honestly, we're not even sure
+if it can be conquered! The platforms move around and even
+disappear from time to time. You need to complete 3 whole laps. 
+Do you have what it takes to master this map?
+<end>
+
+# 맵선택UI에서 맵선택 조건
+<begin warningMsg>
+<color=ffffff>Playable in Pro Channel
+(Item Mode OFF)</color>
+<end>
+
+<begin quickjoindesc>
+Playable in League Revolution
+<end>
+
+onlyspeedmode = true
+
+<begin desc>
+Let's forget about the previous difficulty levels.
+This map is designed for exceptionally skilled players.
+It's Dr. Hell's masterpiece, and honestly, we're not even sure
+if it can be conquered! The platforms move around and even
+disappear from time to time. You need to complete 3 whole laps. 
+Do you have what it takes to master this map?
+<end>
+
+# 타임어택 가능?
+EnableTimeAttack = true
+
+# 질주 거리 계산용 비율 (기본 1.0, 값이 커질수록 질주 거리가 커진다.)
+racelengthmulti = 1.0
+
+
+loadingguifilename = Loading_ment_2020HCFestival_GF
+
+
+rainbowleaguemap = 5,6,7,8
+
+modesettingtype = 179
+
+
+recordingenable = false
+
+ # 삐에로만 선택가능한 맵 ( 이벤트채널을 제외한 랜덤맵에서도 안나옴 ) 
+ CanSelectPieroOnly = true 
+
+<begin loadingment>
+[2024 SPRING GLOBAL TR TALES CUP]
+This time we are going to play the True Cube Hell Map!
+Everyone should run hard~!!!
+<end>

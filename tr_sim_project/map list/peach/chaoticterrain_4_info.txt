@@ -1,0 +1,55 @@
+#
+# 맵 설정 파일.
+#
+
+type = Tales
+
+# 맵번호.
+Number = 13-03
+
+# 바퀴수.
+NumLaps = 1
+
+# 난이도 (별1개 -> 10)
+difficulty = 20
+
+name = Peach Boy and Heungbu Nolbu II
+shortname = Peach Boy & Heungbu
+direction = vert
+start_direction = forward
+
+# 맵선택UI에서 맵 소개
+<begin introduction>
+What would happen if the Peach Boy
+and Heungbu Nolbu II maps were merged?
+<end>
+
+<begin desc>
+
+<end>
+
+# 맵선택UI에서 맵선택 조건
+<begin warningMsg>
+<color=ffffff>Playable in Semipro and Pro Channels
+</color>
+<end>
+
+# 클릭시 묻는 창.
+question = Would you like to try Peach Boy and Heungbu Nolbu II ?
+
+
+# 카메라 FOV
+CameraFov = 60
+
+# 질주 거리 계산용 비율 (기본 1.0, 값이 커질수록 질주 거리가 커진다.)
+racelengthmulti = 0.4
+
+loadingguifilename = Loading_ment_Base
+
+<begin loadingment>
+Runners! A new race has begun!
+Relax your fingers, take a deep breath, and sprint to the finish line!
+<end>
+
+# 위치 저장 가능 맵
+returnpointenable = true

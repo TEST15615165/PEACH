@@ -1,0 +1,66 @@
+## This file edit by GlobalTRPS not copy or use in your server.
+## WebSite: https://www.talesrunner.us
+## Facebook: https://www.facebook.com/GlobalTRPS
+## Discord: https://discord.gg/globaltr
+
+#
+# Map Setting File.
+#
+
+# Map Type
+type = Tales
+
+# Map Number.
+Number = 506-01
+
+# Number of Laps.
+NumLaps = 1
+
+# Difficulty (1 Star -> 10)
+difficulty = 20
+
+name = Classic Version: Peach Boy
+shortname = Peach Boy (Classic)
+direction = vert
+start_direction = forward
+
+# Map Introduction in Map Selection UI
+<begin introduction>
+Adventure with Momotaro, the Peach Boy of Japanese Fairy Tales!
+You have to take a raft to reach Goblin Island on this map. Along
+the way, you'll encounter various Goblins trying to block your path
+in different ways! Try to dodge the Goblins' attacks and use jumps
+to get past the wild cliffs. You will see the Head Goblin deep within
+the map, try to jump on his head to complete the game!
+<end>
+
+# Map Selection Requirement on Map Selection UI
+<begin warningMsg>
+<color=ffffff>Playable in All Channels
+</color>
+<end>
+
+# Mission Type
+missiontype = talesrunner
+
+# Mission Limit Time
+missionlimittime = 170
+
+# Mission Master Time
+missionmastertime = 150
+
+# Race Length Ratio (Basic 1.0, Higher the number the longer the race length.)
+racelengthmulti = 1.6
+
+loadingguifilename = Loading_ment_Base
+
+recordingenable = false
+
+<begin loadingment>
+Runners! I heard that there are goblins at the top of the wild cliffs across the sea!
+Shall we go together to defeat the evil goblin that are bothering the villagers?
+You will meet monkeys, puppies, and pheasants while running along the way.
+They are your friends! Let's go with them to defeat the goblins!
+<end>
+
+bgmfile = map_momo/bgm.ogg

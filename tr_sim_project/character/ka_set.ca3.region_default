@@ -1,0 +1,24 @@
+      face: face=1
+      head: head=1
+   topbody: topbody=1, downbody=1
+  downbody: downbody=1, thigh=1
+      hand: hand=1
+      foot: foot=1
+   foot_up: foot_up=1
+     thigh: thigh=1
+   acchead: acchead=1, head=1
+   accface: accface=1
+   accneck: accneck=1
+   acchand: acchand=1
+   accback: accback=1
+     ghead: ghead=1
+  gacchand: gacchand=1
+  gaccfoot: gaccfoot=1
+      belt: belt=1
+  gtopbody: gtopbody=1
+  gaccpose: gaccpose=1
+  gaccback: gaccback=1
+  accwrist: accwrist=1
+accbooster: accbooster=1
+expansion: expansion=1
+effectjewel: effectjewel=1

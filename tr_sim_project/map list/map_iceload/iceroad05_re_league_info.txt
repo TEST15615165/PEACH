@@ -1,0 +1,76 @@
+#
+# 맵 설정 파일.
+#
+
+# 맵타입
+type = hardcoretraning
+userdatafilepath = map_s2/revolution_league_2205.userdata
+
+# 맵번호.
+Number = 710-07
+
+# 바퀴수.
+NumLaps = 1
+
+# 난이도 (별1개 -> 10)
+difficulty = 100
+
+name = Ice Road
+shortname = Ice Road
+direction = vert
+start_direction = forward
+
+# 맵선택UI에서 맵 소개
+<begin introduction>
+Running on the snow land!!
+Ride the ski and pass the course with fast speed.
+Narrow ways and rolling obstacles will disturb you.
+<end>
+
+# 맵선택UI에서 맵선택 조건
+<begin warningMsg>
+<color=ffffff>Playable in Free Channel
+(Item Mode OFF)</color>
+<end>
+
+<begin quickjoindesc>
+Playable in League Revolution
+<end>
+
+onlyspeedmode = true
+
+# 카메라 FOV
+CameraFov = 90
+
+WeatherParticle = snow.PNG
+WeatherParticleRadius = 70
+WeatherMode = AlwaysOn
+
+# 질주 거리 계산용 비율 (기본 1.0, 값이 커질수록 질주 거리가 커진다.)
+racelengthmulti = 0.68
+
+<begin desc>
+Running on the snow land!!
+Ride the ski and pass the course with fast speed.
+Narrow ways and rolling obstacles will disturb you.
+<end>
+
+# 타임어택 가능?
+EnableTimeAttack = true
+
+loadingguifilename = Loading_ment_2020HCFestival_GF
+
+rainbowleaguemap = 5,6,7,8
+
+modesettingtype = 179
+
+recordingenable = false
+
+ # 삐에로만 선택가능한 맵 ( 이벤트채널을 제외한 랜덤맵에서도 안나옴 ) 
+ CanSelectPieroOnly = true 
+
+<begin loadingment>
+[2024 SPRING GLOBAL TR TALES CUP]
+This time we are going to play the Ice Road Map!
+Everyone should run hard~!!!
+<end>

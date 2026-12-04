@@ -1,0 +1,17 @@
+{
+  "reason": "best_mean_return",
+  "timesteps": 342144,
+  "best_finish_time_s": null,
+  "best_mean_return": 366.5262145996094,
+  "success_rate": 0.0,
+  "avg_checkpoints": 3.0,
+  "wall_s": 29.58,
+  "locked_stats": {
+    "max_speed": 17.0,
+    "acceleration": 16.0,
+    "control": 8.0,
+    "dash_speed_bonus_pct": 10.0,
+    "propulsion_pct": 30.0,
+    "extras": {}
+  }
+}

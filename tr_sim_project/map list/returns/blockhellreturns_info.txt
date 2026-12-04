@@ -1,0 +1,63 @@
+#
+# 맵 설정 파일.
+#
+
+# 맵타입
+type = DRHell
+
+# 맵번호.
+Number = 10-05
+
+# 바퀴수.
+NumLaps = 1
+
+# 난이도 (별1개 -> 10)
+difficulty = 150
+
+name = Block Hell Returns
+shortname = Block Hell Returns
+direction = vert
+start_direction = forward
+
+# 맵선택UI에서 맵 소개
+<begin introduction>
+Let's run on blocks!! Unlike previous maps,
+the blocks in this map have no fixed pattern.
+Dr. Hell designed this map exclusively for the pro players.
+Do you have what it takes to conquer it?
+<end>
+
+# 맵선택UI에서 맵선택 조건
+<begin warningMsg>
+<color=ffffff>Playable in Pro Channel
+(Item Mode OFF)</color>
+<end>
+
+onlyspeedmode = true
+
+<begin desc>
+Let's run on blocks!! Unlike previous maps,
+the blocks in this map have no fixed pattern.
+Dr. Hell designed this map exclusively for the pro players.
+Do you have what it takes to conquer it?
+<end>
+
+# 타임어택 가능?
+EnableTimeAttack = true
+
+# 질주 거리 계산용 비율 (기본 1.0, 값이 커질수록 질주 거리가 커진다.)
+racelengthmulti = 1.0
+
+
+loadingguifilename = Loading_ment_Drhell
+
+
+<begin loadingment>
+Runners! I heard the Block Hell map was getting too easy, so I made an upgraded map!
+Now the blocks not only move up, down, left and right, they also appear and disappear! 
+I look forward to seeing your upgraded skills.
+<end>
+
+rainbowleaguemap = 5,6,7,8
+# 위치 저장 가능 맵
+returnpointenable = true

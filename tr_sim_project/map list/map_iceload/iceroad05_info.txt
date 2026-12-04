@@ -1,0 +1,70 @@
+#
+# 맵 설정 파일.
+#
+
+# 맵타입
+type = DRHell
+
+# 맵번호.
+Number = 10-02
+
+# 바퀴수.
+NumLaps = 1
+
+# 난이도 (별1개 -> 10)
+difficulty = 100
+
+name = Ice Road
+shortname = Ice Road
+direction = vert
+start_direction = forward
+
+# 맵선택UI에서 맵 소개
+<begin introduction>
+Running on the snow land!!
+Ride the ski and pass the course with fast speed.
+Narrow ways and rolling obstacles will disturb you.
+<end>
+
+# 맵선택UI에서 맵선택 조건
+<begin warningMsg>
+<color=ffffff>Playable in Free Channel
+(Item Mode OFF)</color>
+<end>
+
+onlyspeedmode = true
+
+# 카메라 FOV
+CameraFov = 90
+
+WeatherParticle = snow.PNG
+WeatherParticleRadius = 70
+WeatherMode = AlwaysOn
+
+# 질주 거리 계산용 비율 (기본 1.0, 값이 커질수록 질주 거리가 커진다.)
+racelengthmulti = 0.68
+
+<begin desc>
+Running on the snow land!!
+Ride the ski and pass the course with fast speed.
+Narrow ways and rolling obstacles will disturb you.
+<end>
+
+# 타임어택 가능?
+EnableTimeAttack = true
+
+loadingguifilename = Loading_ment_Drhell
+
+
+
+<begin loadingment>
+Runners, you will be racing down on skis this time!
+The path ahead is narrow, so stay balanced and focused.
+Timing is everything, especially when sprinting and jumping.
+One wrong step could cost you dearly!
+Good Luck.
+<end>
+
+rainbowleaguemap = 5,6,7,8
+# 위치 저장 가능 맵
+returnpointenable = true

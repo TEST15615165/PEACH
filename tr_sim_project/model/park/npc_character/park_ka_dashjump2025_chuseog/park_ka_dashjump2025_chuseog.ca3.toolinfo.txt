@@ -1,0 +1,9 @@
+[Part Folder]
+face {
+ka_face_018.pt1
+ka_face_014.pt1
+ka_face_013.pt1
+ka_face_003.pt1
+}
+
+[Animation Folder]

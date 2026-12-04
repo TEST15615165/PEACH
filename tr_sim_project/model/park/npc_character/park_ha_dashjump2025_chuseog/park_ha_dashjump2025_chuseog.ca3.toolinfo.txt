@@ -1,0 +1,10 @@
+[Part Folder]
+face {
+ha_face_017.pt1
+ha_face_014.pt1
+ha_face_013.pt1
+ha_face_012.pt1
+ha_face_010.pt1
+}
+
+[Animation Folder]

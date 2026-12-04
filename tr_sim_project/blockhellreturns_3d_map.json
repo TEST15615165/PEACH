@@ -1,0 +1,3397 @@
+{
+  "base_name": "blockhellreturns",
+  "asset_dir": "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns",
+  "files_loaded": {
+    "blockhellreturns.trv": 1976417,
+    "blockhellreturns.trv_rd": 67,
+    "blockhellreturns.trv_sm": 57
+  },
+  "folder_images": [
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\20261203170135.jpg",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\a_bk.jpg",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\a_dn.jpg",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\a_fr.jpg",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\a_lf.jpg",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\a_rt.jpg",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\a_up.jpg",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\blockhellreturns_image.png",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\blockhellreturns_mapselect_image.png",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\blockhellreturns_mapselect_small_image.png",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\blockhellreturns_small_image.png",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\hps_a_dn.jpg",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\hps_a_up.jpg",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\neverendblockhell_image.png",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\neverendblockhell_mapselect_image.png",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\neverendblockhell_mapselect_small_image.png",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\neverendblockhell_small_image.png",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\realblockhell_image.png",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\realblockhell_mapselect_image.png",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\realblockhell_mapselect_small_image.png",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\realblockhell_olympic_image.png",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\realblockhell_small_image.png",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\육판1.png",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\육판2.png",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\육판3.png",
+    "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\육판4.png"
+  ],
+  "matched_images": {
+    "a_fr.jpg": "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\a_fr.jpg",
+    "a_lf.jpg": "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\a_lf.jpg",
+    "a_bk.jpg": "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\a_bk.jpg",
+    "a_rt.jpg": "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\a_rt.jpg",
+    "a_up.jpg": "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\a_up.jpg",
+    "a_dn.jpg": "C:\\Users\\junp8\\Desktop\\tr_sim_project\\map list\\returns\\a_dn.jpg"
+  },
+  "markers": [
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "TRGameLevelFile",
+      "kind": "marker",
+      "char_index": 0,
+      "nearby_floats": []
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "baseline",
+      "kind": "marker",
+      "char_index": 102,
+      "nearby_floats": []
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "goal_check_point",
+      "kind": "marker",
+      "char_index": 1677104,
+      "nearby_floats": []
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "goal_check_point",
+      "kind": "marker",
+      "char_index": 1677248,
+      "nearby_floats": []
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "goal_check_point",
+      "kind": "marker",
+      "char_index": 1677393,
+      "nearby_floats": []
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "goal_check_point",
+      "kind": "marker",
+      "char_index": 1677538,
+      "nearby_floats": [
+        2.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "goal_check_point",
+      "kind": "marker",
+      "char_index": 1677683,
+      "nearby_floats": [
+        2.0,
+        17.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "goal_check_point",
+      "kind": "marker",
+      "char_index": 1677829,
+      "nearby_floats": [
+        17.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "goal_check_point",
+      "kind": "marker",
+      "char_index": 1677975,
+      "nearby_floats": [
+        4.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "goal_check_point",
+      "kind": "marker",
+      "char_index": 1678121,
+      "nearby_floats": [
+        4.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "goal_check_point",
+      "kind": "marker",
+      "char_index": 1678266,
+      "nearby_floats": []
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "goal_check_point",
+      "kind": "marker",
+      "char_index": 1678412,
+      "nearby_floats": [
+        9.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "check_point",
+      "kind": "marker",
+      "char_index": 1677109,
+      "nearby_floats": []
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "check_point",
+      "kind": "marker",
+      "char_index": 1677253,
+      "nearby_floats": []
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "check_point",
+      "kind": "marker",
+      "char_index": 1677398,
+      "nearby_floats": []
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "check_point",
+      "kind": "marker",
+      "char_index": 1677543,
+      "nearby_floats": [
+        2.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "check_point",
+      "kind": "marker",
+      "char_index": 1677688,
+      "nearby_floats": [
+        2.0,
+        17.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "check_point",
+      "kind": "marker",
+      "char_index": 1677834,
+      "nearby_floats": [
+        17.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "check_point",
+      "kind": "marker",
+      "char_index": 1677980,
+      "nearby_floats": [
+        4.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "check_point",
+      "kind": "marker",
+      "char_index": 1678126,
+      "nearby_floats": [
+        4.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "check_point",
+      "kind": "marker",
+      "char_index": 1678271,
+      "nearby_floats": []
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "check_point",
+      "kind": "marker",
+      "char_index": 1678417,
+      "nearby_floats": [
+        9.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "run-land.wav",
+      "kind": "marker",
+      "char_index": 1674008,
+      "nearby_floats": []
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "run-land.wav",
+      "kind": "marker",
+      "char_index": 1674132,
+      "nearby_floats": [
+        2.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "dust.particles",
+      "kind": "marker",
+      "char_index": 1674022,
+      "nearby_floats": [
+        2.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "dust.particles",
+      "kind": "marker",
+      "char_index": 1674146,
+      "nearby_floats": [
+        2.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "stop-land.wav",
+      "kind": "marker",
+      "char_index": 1674038,
+      "nearby_floats": [
+        2.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "stop-land.wav",
+      "kind": "marker",
+      "char_index": 1674162,
+      "nearby_floats": [
+        2.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "a_fr.jpg",
+      "kind": "marker",
+      "char_index": 1683726,
+      "nearby_floats": [
+        10.0,
+        18.0,
+        11.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "a_lf.jpg",
+      "kind": "marker",
+      "char_index": 1683736,
+      "nearby_floats": [
+        10.0,
+        18.0,
+        11.0,
+        10.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "a_bk.jpg",
+      "kind": "marker",
+      "char_index": 1683746,
+      "nearby_floats": [
+        10.0,
+        18.0,
+        11.0,
+        10.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "a_rt.jpg",
+      "kind": "marker",
+      "char_index": 1683756,
+      "nearby_floats": [
+        18.0,
+        11.0,
+        10.0,
+        1.0,
+        1.0,
+        19.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "a_up.jpg",
+      "kind": "marker",
+      "char_index": 1683766,
+      "nearby_floats": [
+        11.0,
+        10.0,
+        1.0,
+        1.0,
+        192.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "a_dn.jpg",
+      "kind": "marker",
+      "char_index": 1683776,
+      "nearby_floats": [
+        11.0,
+        10.0,
+        1.0,
+        1.0,
+        192.0,
+        1.0
+      ]
+    }
+  ],
+  "numbered_sections": [
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_02",
+      "kind": "numbered_section",
+      "char_index": 20792,
+      "nearby_floats": [
+        5.0,
+        2.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_08",
+      "kind": "numbered_section",
+      "char_index": 31038,
+      "nearby_floats": [
+        8.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_08",
+      "kind": "numbered_section",
+      "char_index": 48508,
+      "nearby_floats": [
+        4.0,
+        8.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_07",
+      "kind": "numbered_section",
+      "char_index": 309904,
+      "nearby_floats": [
+        1.0,
+        7.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 439881,
+      "nearby_floats": [
+        2.0,
+        2.0,
+        2.0,
+        3.0,
+        0.3,
+        2.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 598729,
+      "nearby_floats": [
+        3.0,
+        4.0,
+        6.0,
+        2.0,
+        6.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 598742,
+      "nearby_floats": [
+        3.0,
+        4.0,
+        6.0,
+        2.0,
+        6.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_08",
+      "kind": "numbered_section",
+      "char_index": 636651,
+      "nearby_floats": [
+        8.0,
+        8.0,
+        8.0,
+        4.0,
+        4.0,
+        8.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_07",
+      "kind": "numbered_section",
+      "char_index": 706637,
+      "nearby_floats": [
+        9.0,
+        3.0,
+        9.0,
+        5.0,
+        3.0,
+        2.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_01",
+      "kind": "numbered_section",
+      "char_index": 796458,
+      "nearby_floats": [
+        9.0,
+        9.0,
+        9.0,
+        1.0,
+        9.0,
+        94.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_07",
+      "kind": "numbered_section",
+      "char_index": 858319,
+      "nearby_floats": [
+        7.0,
+        9.0,
+        7.0,
+        9.0,
+        7.0,
+        9.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_02",
+      "kind": "numbered_section",
+      "char_index": 863560,
+      "nearby_floats": [
+        9.0,
+        9.0,
+        2.0,
+        9.0,
+        7.0,
+        4.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 943610,
+      "nearby_floats": [
+        9.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 943853,
+      "nearby_floats": [
+        9.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 944676,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        9.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 944916,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        9.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 945440,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        9.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 945731,
+      "nearby_floats": [
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 946267,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        9.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 946516,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        9.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 946815,
+      "nearby_floats": [
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 947362,
+      "nearby_floats": [
+        6.0,
+        9.0,
+        33.0,
+        3.0,
+        9.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 947613,
+      "nearby_floats": [
+        4.0,
+        33.0,
+        3.0,
+        9.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 947909,
+      "nearby_floats": [
+        8.0,
+        33.0,
+        3.0,
+        7.0,
+        7.0,
+        9.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 948158,
+      "nearby_floats": [
+        4.0,
+        2.0,
+        33.0,
+        3.0,
+        9.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 948454,
+      "nearby_floats": [
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 948702,
+      "nearby_floats": [
+        9.0,
+        33.0,
+        3.0,
+        7.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 948996,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        9.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 949240,
+      "nearby_floats": [
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 949534,
+      "nearby_floats": [
+        9.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 950065,
+      "nearby_floats": [
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 950306,
+      "nearby_floats": [
+        9.0,
+        6.0,
+        33.0,
+        3.0,
+        1.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 950597,
+      "nearby_floats": [
+        9.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 950842,
+      "nearby_floats": [
+        9.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_04",
+      "kind": "numbered_section",
+      "char_index": 960793,
+      "nearby_floats": [
+        6.0,
+        5.0,
+        6.0,
+        1.0,
+        5.0,
+        6.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1002730,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1002828,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1002878,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1002928,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1002978,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1003027,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1003076,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1003172,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        7.0,
+        33.0,
+        3.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1003221,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        6.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1003271,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        6.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1003368,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1003418,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1003468,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1003518,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        4.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1003568,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        4.0,
+        33.0,
+        3.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1003618,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1003715,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1003764,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1003813,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1003909,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        9.0,
+        7.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1003959,
+      "nearby_floats": [
+        7.0,
+        33.0,
+        3.0,
+        6.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1004009,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        6.0,
+        33.0,
+        3.0,
+        4.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1004058,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        4.0,
+        33.0,
+        3.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1004108,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        3.0,
+        33.0,
+        3.0,
+        1.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1004254,
+      "nearby_floats": [
+        7.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1004303,
+      "nearby_floats": [
+        7.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1004353,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1004450,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        8.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1004499,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        8.0,
+        33.0,
+        3.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1004548,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        8.0,
+        33.0,
+        3.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1004597,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1004646,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1004696,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1004793,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1004843,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1004893,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1004990,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        8.0,
+        33.0,
+        3.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1005040,
+      "nearby_floats": [
+        8.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1005090,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1005140,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        4.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1005190,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        4.0,
+        33.0,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1005240,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        6.0,
+        33.0,
+        3.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1005336,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1005385,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1005434,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1005530,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1005581,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1005632,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1005682,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1005732,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        8.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1005782,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        8.0,
+        33.0,
+        3.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1005926,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        9.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1006115,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1006164,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1006213,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1006262,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1006312,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1006409,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        7.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1006459,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        7.0,
+        33.0,
+        3.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1006509,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        7.0,
+        33.0,
+        3.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1006606,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        33.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1006656,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        1.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1006706,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        33.0,
+        3.0,
+        1.0,
+        33.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1006756,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        1.0,
+        33.0,
+        3.0,
+        63.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1006805,
+      "nearby_floats": [
+        33.0,
+        3.0,
+        63.0,
+        33.0,
+        3.0,
+        5.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_05",
+      "kind": "numbered_section",
+      "char_index": 1090600,
+      "nearby_floats": [
+        9.0,
+        6.0,
+        4.0,
+        5.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_06",
+      "kind": "numbered_section",
+      "char_index": 1120271,
+      "nearby_floats": [
+        6.0,
+        4.0,
+        4.0,
+        6.0,
+        8.0,
+        1.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_06",
+      "kind": "numbered_section",
+      "char_index": 1120286,
+      "nearby_floats": [
+        6.0,
+        4.0,
+        4.0,
+        6.0,
+        8.0,
+        1.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_06",
+      "kind": "numbered_section",
+      "char_index": 1129338,
+      "nearby_floats": [
+        7.0,
+        9.0,
+        3.0,
+        6.0,
+        8.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_08",
+      "kind": "numbered_section",
+      "char_index": 1149685,
+      "nearby_floats": [
+        5.0,
+        4.0,
+        4.0,
+        8.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_08",
+      "kind": "numbered_section",
+      "char_index": 1183943,
+      "nearby_floats": [
+        18.0,
+        8.0,
+        5.0,
+        5.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1290534,
+      "nearby_floats": [
+        3.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1319269,
+      "nearby_floats": [
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_01",
+      "kind": "numbered_section",
+      "char_index": 1469701,
+      "nearby_floats": [
+        6.0,
+        89.0,
+        4.0,
+        1.0,
+        89.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_06",
+      "kind": "numbered_section",
+      "char_index": 1655731,
+      "nearby_floats": [
+        2.0,
+        1.0,
+        6.0,
+        2.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_02",
+      "kind": "numbered_section",
+      "char_index": 1674128,
+      "nearby_floats": [
+        2.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_02",
+      "kind": "numbered_section",
+      "char_index": 1683328,
+      "nearby_floats": [
+        1.0,
+        9.0,
+        9.0,
+        1.0,
+        2.0,
+        4.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_04",
+      "kind": "numbered_section",
+      "char_index": 1683366,
+      "nearby_floats": [
+        9.0,
+        9.0,
+        1.0,
+        2.0,
+        4.0,
+        5.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_05",
+      "kind": "numbered_section",
+      "char_index": 1683404,
+      "nearby_floats": [
+        1.0,
+        2.0,
+        4.0,
+        5.0,
+        5.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1683441,
+      "nearby_floats": [
+        2.0,
+        4.0,
+        5.0,
+        5.0,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_07",
+      "kind": "numbered_section",
+      "char_index": 1683518,
+      "nearby_floats": [
+        5.0,
+        5.0,
+        3.0,
+        6.0,
+        5.0,
+        7.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_08",
+      "kind": "numbered_section",
+      "char_index": 1683553,
+      "nearby_floats": [
+        3.0,
+        6.0,
+        5.0,
+        7.0,
+        8.0,
+        9.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_09",
+      "kind": "numbered_section",
+      "char_index": 1683591,
+      "nearby_floats": [
+        6.0,
+        5.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_01",
+      "kind": "numbered_section",
+      "char_index": 1715797,
+      "nearby_floats": [
+        6.0,
+        1.0,
+        3.0,
+        3.0,
+        9.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_02",
+      "kind": "numbered_section",
+      "char_index": 1716031,
+      "nearby_floats": [
+        9.0,
+        2.0,
+        3.0,
+        3.0,
+        7.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_03",
+      "kind": "numbered_section",
+      "char_index": 1716270,
+      "nearby_floats": [
+        9.0,
+        3.0,
+        3.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_04",
+      "kind": "numbered_section",
+      "char_index": 1716508,
+      "nearby_floats": [
+        9.0,
+        4.0,
+        3.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_05",
+      "kind": "numbered_section",
+      "char_index": 1716746,
+      "nearby_floats": [
+        9.0,
+        5.0,
+        3.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_06",
+      "kind": "numbered_section",
+      "char_index": 1716983,
+      "nearby_floats": [
+        9.0,
+        6.0,
+        3.0,
+        3.0,
+        7.0,
+        9.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_07",
+      "kind": "numbered_section",
+      "char_index": 1717215,
+      "nearby_floats": [
+        9.0,
+        7.0,
+        3.0,
+        3.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_08",
+      "kind": "numbered_section",
+      "char_index": 1717453,
+      "nearby_floats": [
+        9.0,
+        8.0,
+        3.0,
+        3.0,
+        9.0
+      ]
+    },
+    {
+      "source_file": "blockhellreturns.trv",
+      "label": "section_09",
+      "kind": "numbered_section",
+      "char_index": 1717685,
+      "nearby_floats": [
+        9.0,
+        9.0,
+        3.0,
+        3.0
+      ]
+    }
+  ],
+  "prop_entries": [],
+  "float_pool": [
+    15129.3652,
+    -3063.9998,
+    128.0,
+    0.5,
+    -2048.0,
+    512.0,
+    0.5,
+    -2.0,
+    32.0,
+    -32.0,
+    2.0,
+    -0.125,
+    -0.5,
+    32768.0,
+    32768.0,
+    -5.8033,
+    32.0,
+    -5.8033,
+    5.8033,
+    -5.8033,
+    5.8033,
+    -5.8033,
+    5.8033,
+    5.8033,
+    5.8033,
+    -5.8033,
+    -5.8033,
+    5.8033,
+    -5.8033,
+    5.8033,
+    -2048.0,
+    -5.8033,
+    -5.8033,
+    5.8033,
+    -5.8033,
+    -5.8033,
+    -5.8033,
+    -5.8033,
+    -2048.0,
+    -5.8033,
+    -5.8033,
+    -5.8033,
+    -512.0,
+    -5.8033,
+    5.8033,
+    5.8033,
+    5.8033,
+    -8.0,
+    -5.8033,
+    -5.8033,
+    5.8033,
+    5.8033,
+    5.8033,
+    -5.8033,
+    8.0,
+    -5.8033,
+    5.8033,
+    5.8033,
+    -5.8033,
+    -5.8033,
+    5.8033,
+    5.8033,
+    5.8033,
+    5.8033,
+    5.8033,
+    5.8033,
+    5.8033,
+    5.8033,
+    5.8033,
+    5.8033,
+    -5.8033,
+    8192.0,
+    5.8033,
+    -8.0,
+    128.0,
+    -5.8033,
+    2048.0,
+    -5.8033,
+    -5.8033,
+    5.8033,
+    -5.8033,
+    5.8033,
+    -5.8033,
+    5.8033,
+    -2.0,
+    2048.0,
+    5.8033,
+    -8192.0,
+    5.8033,
+    32.0,
+    -5.8033,
+    5.8033,
+    5.8033,
+    -32.0,
+    -5.8033,
+    -5.8033,
+    -5.8033,
+    -5.8033,
+    128.0,
+    -5.8033,
+    128.0,
+    -5.8033,
+    -5.8033,
+    -5.8033,
+    -5.8033,
+    128.0,
+    5.8033,
+    5.8033,
+    -8.0,
+    5.8033,
+    -5.8033,
+    5.8033,
+    5.8033,
+    -5.8033,
+    -5.8033,
+    -5.8033,
+    5.8033,
+    -5.8033,
+    5.8033,
+    0.125,
+    5.8033,
+    -5.8033,
+    -5.8033,
+    5.8033,
+    5.8033,
+    -5.8033,
+    5.8033,
+    5.8033,
+    5.8033,
+    5.8033,
+    -5.8033,
+    -5.8033,
+    5.8033,
+    -8192.0,
+    -5.8033,
+    5.8033,
+    -32768.0,
+    5.8033,
+    5.8033,
+    -5.8033,
+    5.8033,
+    5.8033,
+    -32.0,
+    0.5,
+    -32.0,
+    5.8033,
+    -8.0,
+    -5.8033,
+    -128.0,
+    -5.8033,
+    5.8033,
+    32.0,
+    5.8033,
+    5.8033,
+    128.0,
+    128.0,
+    -5.8033,
+    5.8033,
+    -5.8033,
+    -0.5,
+    -0.125,
+    5.8033,
+    -32.0,
+    32768.0,
+    5.8033,
+    -5.8033,
+    -0.5,
+    8.0,
+    -0.5,
+    -5.8033,
+    5.8033,
+    -5.8033,
+    -5.8033,
+    5.8033,
+    -5.8033,
+    2.0,
+    5.8033,
+    -2.0,
+    -5.8033,
+    5.8033,
+    -512.0,
+    -5.8033,
+    -2048.0,
+    2.0,
+    -5.8033,
+    -2048.0,
+    5.8033,
+    32768.0,
+    -5.8033,
+    5.8033,
+    0.5,
+    8192.0,
+    2048.0,
+    -32768.0,
+    5.8033,
+    2048.0,
+    8192.0,
+    5.8033,
+    5.8033,
+    -5.8033,
+    -0.125,
+    5.8033,
+    -5.8033,
+    -0.5,
+    -5.8033,
+    5.8033,
+    -5.8033,
+    8192.0,
+    5.8033,
+    128.0,
+    -0.125,
+    0.5,
+    -0.5,
+    -5.8033,
+    32.0,
+    8192.0,
+    5.8033,
+    512.0,
+    0.125,
+    5.8033,
+    -8.0,
+    -5.8033,
+    8.0,
+    2048.0,
+    8.0,
+    -5.8033,
+    -32768.0,
+    5.8033,
+    -5.8033,
+    5.8033,
+    -5.8033,
+    -5.8033,
+    -32.0,
+    8192.0,
+    5.8033,
+    128.0,
+    5.8033,
+    2.0,
+    -5.8033,
+    2048.0,
+    1485.6567,
+    1485.6567,
+    1485.6567,
+    -5.8033,
+    -5.8033,
+    -0.5,
+    -0.3627,
+    0.3627,
+    -2.0,
+    -2.0,
+    -512.0,
+    0.3627,
+    -5.8033,
+    -512.0,
+    8192.0,
+    0.5,
+    -512.0,
+    2.0,
+    -92.8535,
+    -92.8535,
+    32.0,
+    512.0,
+    -2.0,
+    -23770.5078,
+    -23770.5078,
+    2.0,
+    92.8535,
+    -8192.0,
+    1485.6567,
+    -1485.6567,
+    -0.5,
+    -0.3627,
+    92.8535,
+    -32768.0,
+    0.3627,
+    -23770.5078,
+    -8192.0,
+    512.0,
+    8.0,
+    -8192.0,
+    1485.6567,
+    1485.6567,
+    -32768.0,
+    128.0,
+    92.8535,
+    -23770.5078,
+    -8192.0,
+    32768.0,
+    92.8535,
+    0.125,
+    512.0,
+    2.0,
+    -2.0,
+    -0.3627,
+    -0.125,
+    0.5,
+    5.8033,
+    512.0,
+    0.5,
+    -32.0,
+    -32768.0,
+    -5.8033,
+    -23770.5078,
+    2.0,
+    -512.0,
+    92.8535,
+    -8192.0,
+    1485.6567,
+    -1485.6567,
+    -0.125,
+    128.0,
+    1485.6567,
+    -0.5,
+    32.0,
+    -92.8535,
+    -5.8033,
+    -0.5,
+    23770.5078,
+    32768.0,
+    -32.0,
+    -5.8033,
+    -2.0,
+    5.8033,
+    128.0,
+    -1485.6567,
+    -0.3627,
+    -1485.6567,
+    -512.0,
+    512.0,
+    -32.0,
+    -5.8033,
+    -23770.5078,
+    2.0,
+    -512.0,
+    128.0,
+    -5.8033,
+    5.8033,
+    5.8033,
+    -8.0,
+    23770.5078,
+    512.0,
+    -5.8033,
+    -1485.6567,
+    8.0,
+    0.3627,
+    2048.0,
+    -5.8033,
+    23770.5078,
+    32768.0,
+    -0.3627,
+    0.125,
+    -512.0,
+    5.8033,
+    -5.8033,
+    0.3627,
+    -0.3627,
+    92.8535,
+    32.0,
+    0.125,
+    -5.8033,
+    32768.0,
+    1485.6567,
+    -5.8033,
+    8192.0,
+    32.0,
+    5.8033,
+    0.125,
+    -23770.5078,
+    92.8535,
+    0.3627,
+    1485.6567,
+    23770.5078,
+    -2.0,
+    -2048.0,
+    -1485.6567,
+    -8192.0,
+    -2048.0,
+    8.0,
+    8192.0,
+    0.125,
+    23770.5078,
+    -2.0,
+    -5942.627,
+    0.125,
+    0.0907,
+    -0.125,
+    -23770.5078,
+    -0.125,
+    0.3627,
+    0.5,
+    -5.8033,
+    0.5,
+    -5.8033,
+    -92.8535,
+    -32.0,
+    -23.2134,
+    32.0,
+    512.0,
+    1485.6567,
+    -8192.0,
+    -1485.6567,
+    -512.0,
+    -32.0,
+    -371.4142,
+    -2.0,
+    512.0,
+    -512.0,
+    512.0,
+    -32.0,
+    8.0,
+    -2.0,
+    1485.6567,
+    -2.0,
+    -92.8535,
+    8.0,
+    1.4508,
+    0.5,
+    -1485.6567,
+    92.8535,
+    1485.6567,
+    -371.4142,
+    512.0,
+    23770.5078,
+    -512.0,
+    -1485.6567,
+    -92.8535,
+    -512.0,
+    1485.6567,
+    -512.0,
+    0.5,
+    -8.0,
+    -1485.6567,
+    -8192.0,
+    92.8535,
+    0.125,
+    0.3627,
+    -8192.0,
+    128.0,
+    23770.5078,
+    0.125,
+    -0.3627,
+    -0.125,
+    -23.2134,
+    0.3627,
+    0.125,
+    -8.0,
+    -92.8535,
+    -0.3627,
+    23770.5078,
+    1485.6567,
+    -512.0,
+    -8.0,
+    -32.0,
+    -512.0,
+    2.0,
+    -92.8535,
+    0.125,
+    -5.8033,
+    512.0,
+    23770.5078,
+    -512.0,
+    -92.8535,
+    512.0,
+    92.8535,
+    -0.125,
+    0.3627,
+    -2.0,
+    -0.0907,
+    512.0,
+    5.8033,
+    92.8535,
+    -512.0,
+    512.0,
+    -1485.6567,
+    23770.5078,
+    32768.0,
+    92.8535,
+    5.8033,
+    23770.5078,
+    -1485.6567,
+    1485.6567,
+    -512.0,
+    128.0,
+    -23.2134,
+    128.0,
+    -5942.627,
+    -128.0,
+    1485.6567,
+    -5.8033,
+    23.2134,
+    -1485.6567,
+    32768.0,
+    -2048.0,
+    8192.0,
+    -1485.6567,
+    -0.125,
+    0.0907,
+    1485.6567,
+    128.0,
+    -5.8033,
+    8192.0,
+    -128.0,
+    -512.0,
+    -8192.0,
+    -32768.0,
+    -2048.0,
+    -8192.0,
+    -8.0,
+    32.0,
+    -1.4508,
+    23.2134,
+    -32.0,
+    5.8033,
+    0.0907,
+    2.0,
+    -23770.5078,
+    1.4508,
+    8192.0,
+    8192.0,
+    5942.627,
+    -1485.6567,
+    23770.5078,
+    128.0,
+    8.0,
+    23770.5078,
+    -0.3627,
+    2048.0,
+    128.0,
+    128.0,
+    5.8033,
+    -128.0,
+    -0.3627,
+    -92.8535,
+    2048.0,
+    -8192.0,
+    -1485.6567,
+    -23.2134,
+    -0.3627,
+    -5.8033,
+    -5942.627,
+    -8192.0,
+    0.3627,
+    -32768.0,
+    -1485.6567,
+    -23770.5078,
+    1.4508,
+    -92.8535,
+    2048.0,
+    -0.0907,
+    -32768.0,
+    -0.125,
+    2048.0,
+    92.8535,
+    2048.0,
+    -0.0907,
+    1485.6567,
+    32768.0,
+    -0.125,
+    -23770.5078,
+    -2.0,
+    0.3627,
+    -0.3627,
+    92.8535,
+    0.3627,
+    1485.6567,
+    2048.0,
+    32.0,
+    5942.627,
+    23770.5078,
+    2048.0,
+    -0.0907,
+    -128.0,
+    1485.6567,
+    -5.8033,
+    23.2134,
+    2.0,
+    -2.0,
+    -2048.0,
+    -8192.0,
+    -0.125,
+    -512.0,
+    2.0,
+    -371.4142,
+    8192.0,
+    371.4142,
+    -371.4142,
+    32.0,
+    -512.0,
+    -23770.5078,
+    512.0,
+    1.4508,
+    -0.3627,
+    -512.0,
+    1485.6567,
+    0.125,
+    -0.3627,
+    -2.0,
+    -512.0,
+    8192.0,
+    -32.0,
+    5942.627,
+    0.3627,
+    8192.0,
+    0.3627,
+    32.0,
+    5.8033,
+    32.0,
+    -512.0,
+    512.0,
+    -32.0,
+    -23.2134,
+    -23.2134,
+    2.0,
+    -512.0,
+    0.0907,
+    -5.8033,
+    32.0,
+    -32.0,
+    0.125,
+    -2.0,
+    -371.4142,
+    -512.0,
+    23770.5078,
+    -23.2134,
+    -512.0,
+    23.2134,
+    -0.125,
+    -1.4508,
+    2.0,
+    -2.0,
+    92.8535,
+    0.3627,
+    2.0,
+    -2.0,
+    512.0,
+    -512.0,
+    -512.0,
+    -2.0,
+    -2.0,
+    -2.0,
+    5.8033,
+    5942.627,
+    2.0,
+    -5.8033,
+    0.3627,
+    2.0,
+    2.0,
+    -2.0,
+    2.0,
+    -5.8033,
+    -2.0,
+    2.0,
+    1485.6567,
+    2.0,
+    -5.8033,
+    2.0,
+    5942.627,
+    -2.0,
+    -2.0,
+    -2.0,
+    -23.2134,
+    5942.627,
+    -2.0,
+    2.0,
+    -5.8033,
+    2.0,
+    -92.8535,
+    2.0,
+    0.3627,
+    2.0,
+    -2.0,
+    -0.3627,
+    2.0,
+    5.8033,
+    -2.0,
+    -1485.6567,
+    -2.0,
+    2.0,
+    2.0,
+    -0.0907,
+    2.0,
+    -2.0,
+    -2.0,
+    2.0,
+    -2.0,
+    -0.3627,
+    -2.0,
+    -2.0,
+    -2.0,
+    -2.0,
+    2.0,
+    -23770.5078,
+    -2.0,
+    5.8033,
+    -0.748,
+    -0.748,
+    5.8033,
+    -1485.6567,
+    2.0,
+    2.0,
+    2.0,
+    -2.0,
+    2.0,
+    -2.0,
+    0.0907,
+    -2.0,
+    -2.0,
+    -23770.5078,
+    2.0,
+    -92.8535,
+    2.0,
+    -0.3627,
+    2.0,
+    2.0,
+    -5.8033,
+    -2.0,
+    -2.0,
+    2.0,
+    -1485.6567,
+    -2.0,
+    2.0,
+    2.0,
+    -2.0,
+    92.8535,
+    2.0,
+    -2.0,
+    -1485.6567,
+    2.0,
+    -1485.6567,
+    0.3627,
+    -2.0,
+    23770.5078,
+    -371.4142,
+    0.3627,
+    2.0,
+    -2.0,
+    -2.0,
+    -2.0,
+    23770.5078,
+    -1485.6567,
+    2.0,
+    2.0,
+    5.8033,
+    -0.3627,
+    0.0907,
+    -2.0,
+    -2.0,
+    1485.6567,
+    -92.8535,
+    5.8033,
+    -0.3627,
+    -2.0,
+    5942.627,
+    -5.8033,
+    2.0,
+    -12255.999,
+    2.0,
+    92.8535,
+    2.0,
+    92.8535,
+    -2.0,
+    2.0,
+    -92.8535,
+    -2.0,
+    2.0,
+    5.8033,
+    512.0,
+    5.8033,
+    -2.0,
+    -23770.5078,
+    -0.0907,
+    -512.0,
+    1485.6567,
+    -0.3627,
+    1.4508,
+    -0.3627,
+    -1485.6567,
+    -512.0,
+    -92.8535,
+    -2.0,
+    2.0,
+    0.3627,
+    -5942.627,
+    -23770.5078,
+    -512.0,
+    5.8033,
+    -1485.6567,
+    -23770.5078,
+    2.0,
+    -2.0,
+    -5.8033,
+    512.0,
+    512.0,
+    1485.6567,
+    32.0,
+    -5.8033,
+    5.8033,
+    23770.5078,
+    -512.0,
+    8192.0
+  ],
+  "platforms": [
+    {
+      "platform_id": "plat_000_start",
+      "kind": "start",
+      "cx": 0.0,
+      "cy": -1.0,
+      "cz": 15.0,
+      "dx": 24.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "START"
+    },
+    {
+      "platform_id": "plat_001_normal",
+      "kind": "normal",
+      "cx": 5.15,
+      "cy": 0.8,
+      "cz": 55.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_02"
+    },
+    {
+      "platform_id": "plat_002_normal",
+      "kind": "normal",
+      "cx": 10.46,
+      "cy": 2.6,
+      "cz": 90.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_07"
+    },
+    {
+      "platform_id": "plat_003_normal",
+      "kind": "normal",
+      "cx": 12.89,
+      "cy": 4.48,
+      "cz": 125.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_004_normal",
+      "kind": "normal",
+      "cx": 11.37,
+      "cy": 6.46,
+      "cz": 160.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_01"
+    },
+    {
+      "platform_id": "plat_005_normal",
+      "kind": "normal",
+      "cx": 5.13,
+      "cy": 8.92,
+      "cz": 195.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_006_normal",
+      "kind": "normal",
+      "cx": 3.84,
+      "cy": 10.78,
+      "cz": 230.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_007_normal",
+      "kind": "normal",
+      "cx": 2.31,
+      "cy": 12.64,
+      "cz": 265.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_008_normal",
+      "kind": "normal",
+      "cx": -2.39,
+      "cy": 14.62,
+      "cz": 300.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_009_normal",
+      "kind": "normal",
+      "cx": -0.06,
+      "cy": 16.46,
+      "cz": 335.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_010_normal",
+      "kind": "normal",
+      "cx": 13.47,
+      "cy": 18.32,
+      "cz": 370.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_011_normal",
+      "kind": "normal",
+      "cx": 15.39,
+      "cy": 20.78,
+      "cz": 405.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_012_normal",
+      "kind": "normal",
+      "cx": 16.78,
+      "cy": 23.24,
+      "cz": 440.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_013_normal",
+      "kind": "normal",
+      "cx": 19.19,
+      "cy": 25.1,
+      "cz": 475.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_014_normal",
+      "kind": "normal",
+      "cx": 14.92,
+      "cy": 26.96,
+      "cz": 510.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_015_normal",
+      "kind": "normal",
+      "cx": 8.67,
+      "cy": 28.82,
+      "cz": 545.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_016_normal",
+      "kind": "normal",
+      "cx": 4.75,
+      "cy": 30.68,
+      "cz": 580.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_017_normal",
+      "kind": "normal",
+      "cx": 5.68,
+      "cy": 32.54,
+      "cz": 615.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_018_normal",
+      "kind": "normal",
+      "cx": 11.36,
+      "cy": 34.4,
+      "cz": 650.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_019_normal",
+      "kind": "normal",
+      "cx": 19.29,
+      "cy": 36.26,
+      "cz": 685.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_020_normal",
+      "kind": "normal",
+      "cx": 25.82,
+      "cy": 38.12,
+      "cz": 720.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_021_normal",
+      "kind": "normal",
+      "cx": 21.42,
+      "cy": 40.58,
+      "cz": 755.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_022_normal",
+      "kind": "normal",
+      "cx": 21.39,
+      "cy": 42.44,
+      "cz": 790.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_023_normal",
+      "kind": "normal",
+      "cx": 15.89,
+      "cy": 44.3,
+      "cz": 825.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_024_normal",
+      "kind": "normal",
+      "cx": 9.09,
+      "cy": 46.16,
+      "cz": 860.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_025_normal",
+      "kind": "normal",
+      "cx": -1.26,
+      "cy": 48.62,
+      "cz": 895.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_026_normal",
+      "kind": "normal",
+      "cx": 2.78,
+      "cy": 50.48,
+      "cz": 930.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_027_normal",
+      "kind": "normal",
+      "cx": 10.04,
+      "cy": 52.34,
+      "cz": 965.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_028_normal",
+      "kind": "normal",
+      "cx": 18.73,
+      "cy": 54.2,
+      "cz": 1000.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_029_normal",
+      "kind": "normal",
+      "cx": 25.56,
+      "cy": 56.06,
+      "cz": 1035.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_030_normal",
+      "kind": "normal",
+      "cx": 27.72,
+      "cy": 57.92,
+      "cz": 1070.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_031_normal",
+      "kind": "normal",
+      "cx": 24.41,
+      "cy": 59.78,
+      "cz": 1105.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_032_normal",
+      "kind": "normal",
+      "cx": 17.27,
+      "cy": 61.64,
+      "cz": 1140.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_033_normal",
+      "kind": "normal",
+      "cx": 9.73,
+      "cy": 63.5,
+      "cz": 1175.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_034_normal",
+      "kind": "normal",
+      "cx": 5.34,
+      "cy": 65.36,
+      "cz": 1210.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_03"
+    },
+    {
+      "platform_id": "plat_035_normal",
+      "kind": "normal",
+      "cx": -0.56,
+      "cy": 67.24,
+      "cz": 1245.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_06"
+    },
+    {
+      "platform_id": "plat_036_normal",
+      "kind": "normal",
+      "cx": 4.76,
+      "cy": 69.2,
+      "cz": 1280.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_08"
+    },
+    {
+      "platform_id": "plat_037_normal",
+      "kind": "normal",
+      "cx": 9.43,
+      "cy": 71.0,
+      "cz": 1315.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_01"
+    },
+    {
+      "platform_id": "plat_038_goal",
+      "kind": "goal",
+      "cx": 12.67,
+      "cy": 71.75,
+      "cz": 1350.0,
+      "dx": 26.0,
+      "dy": 2.5,
+      "dz": 28.0,
+      "source_label": "goal_check_point"
+    },
+    {
+      "platform_id": "plat_039_checkpoint",
+      "kind": "checkpoint",
+      "cx": 12.96,
+      "cy": 72.75,
+      "cz": 1384.0,
+      "dx": 26.0,
+      "dy": 2.5,
+      "dz": 28.0,
+      "source_label": "check_point"
+    },
+    {
+      "platform_id": "plat_040_goal",
+      "kind": "goal",
+      "cx": 8.64,
+      "cy": 73.75,
+      "cz": 1418.0,
+      "dx": 26.0,
+      "dy": 2.5,
+      "dz": 28.0,
+      "source_label": "goal_check_point"
+    },
+    {
+      "platform_id": "plat_041_checkpoint",
+      "kind": "checkpoint",
+      "cx": 1.02,
+      "cy": 74.75,
+      "cz": 1452.0,
+      "dx": 26.0,
+      "dy": 2.5,
+      "dz": 28.0,
+      "source_label": "check_point"
+    },
+    {
+      "platform_id": "plat_042_goal",
+      "kind": "goal",
+      "cx": -6.71,
+      "cy": 75.75,
+      "cz": 1486.0,
+      "dx": 26.0,
+      "dy": 2.5,
+      "dz": 28.0,
+      "source_label": "goal_check_point"
+    },
+    {
+      "platform_id": "plat_043_checkpoint",
+      "kind": "checkpoint",
+      "cx": -11.1,
+      "cy": 76.75,
+      "cz": 1520.0,
+      "dx": 26.0,
+      "dy": 2.5,
+      "dz": 28.0,
+      "source_label": "check_point"
+    },
+    {
+      "platform_id": "plat_044_goal",
+      "kind": "goal",
+      "cx": -10.17,
+      "cy": 77.75,
+      "cz": 1554.0,
+      "dx": 26.0,
+      "dy": 2.5,
+      "dz": 28.0,
+      "source_label": "goal_check_point"
+    },
+    {
+      "platform_id": "plat_045_normal",
+      "kind": "normal",
+      "cx": -2.16,
+      "cy": 79.0,
+      "cz": 1588.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_04"
+    },
+    {
+      "platform_id": "plat_046_normal",
+      "kind": "normal",
+      "cx": 5.82,
+      "cy": 79.0,
+      "cz": 1623.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_07"
+    },
+    {
+      "platform_id": "plat_047_normal",
+      "kind": "normal",
+      "cx": 12.38,
+      "cy": 79.0,
+      "cz": 1658.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_01"
+    },
+    {
+      "platform_id": "plat_048_normal",
+      "kind": "normal",
+      "cx": 14.98,
+      "cy": 79.0,
+      "cz": 1693.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_04"
+    },
+    {
+      "platform_id": "plat_049_normal",
+      "kind": "normal",
+      "cx": 11.78,
+      "cy": 79.0,
+      "cz": 1728.0,
+      "dx": 20.0,
+      "dy": 2.0,
+      "dz": 30.0,
+      "source_label": "section_07"
+    },
+    {
+      "platform_id": "plat_050_goal",
+      "kind": "goal",
+      "cx": 11.78,
+      "cy": 80.0,
+      "cz": 1775.0,
+      "dx": 30.0,
+      "dy": 3.0,
+      "dz": 36.0,
+      "source_label": "GOAL_FINISH"
+    }
+  ],
+  "bounds_3d": {
+    "min_x": -44.1,
+    "max_x": 57.72,
+    "min_y": -17.0,
+    "max_y": 111.5,
+    "min_z": -10.0,
+    "max_z": 1813.0
+  }
+}

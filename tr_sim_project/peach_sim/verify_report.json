@@ -1,0 +1,172 @@
+{
+  "passed": 32,
+  "failed": 1,
+  "units_per_meter": 180.0,
+  "results": [
+    {
+      "check": "triangle count raw == binary",
+      "ok": true,
+      "detail": "26816 vs 26816"
+    },
+    {
+      "check": "checkpoint count raw == binary",
+      "ok": true,
+      "detail": "10 vs 10"
+    },
+    {
+      "check": "triangle flags match",
+      "ok": true,
+      "detail": "300 sampled"
+    },
+    {
+      "check": "triangle vertices match",
+      "ok": true,
+      "detail": "max delta 0.00e+00"
+    },
+    {
+      "check": "triangle normals match",
+      "ok": true,
+      "detail": "max delta 0.00e+00"
+    },
+    {
+      "check": "bounds match",
+      "ok": true,
+      "detail": "max delta 0.00e+00"
+    },
+    {
+      "check": "json triangle count matches",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "json checkpoint count matches",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "checkpoint transforms match",
+      "ok": true,
+      "detail": "max delta 6.10e-05"
+    },
+    {
+      "check": "finish transform matches",
+      "ok": true,
+      "detail": "max delta 4.58e-05"
+    },
+    {
+      "check": "spawn inside bounds",
+      "ok": true,
+      "detail": "(-211.48, 12045.61, 28.88)"
+    },
+    {
+      "check": "finish inside bounds",
+      "ok": true,
+      "detail": "(5639.04, 120542.88, 145.46)"
+    },
+    {
+      "check": "all checkpoints inside bounds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "all gates above terrain",
+      "ok": true,
+      "detail": "gap range 900..3018"
+    },
+    {
+      "check": "spawn is on terrain",
+      "ok": true,
+      "detail": "spawn.z=28.88 ground=27.87716385950079"
+    },
+    {
+      "check": "checkpoint ground_z matches raw mesh",
+      "ok": true,
+      "detail": "max delta 0.000"
+    },
+    {
+      "check": "checkpoint ground_z is a walkable surface",
+      "ok": false,
+      "detail": "cp7: json=4711.6 walkable=4159.2"
+    },
+    {
+      "check": "3D map render written",
+      "ok": true,
+      "detail": "C:\\Users\\junp8\\Desktop\\tr_sim_project\\peach_sim\\verify_map_3d.png"
+    },
+    {
+      "check": "jump apex clears step height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "jump apex > half capsule height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "time to max speed < 0.30 s",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "dash distance > 2 radii",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "slide travels forward",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "max slope is walkable range",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "checkpoint radius < half min gate spacing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "fixed_dt is small (<=1/120)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "slide_height < height",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "double jump apex positive",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "deterministic replay",
+      "ok": true,
+      "detail": "delta 0.00e+00"
+    },
+    {
+      "check": "fixed-step invariance (1/60 vs 1/30)",
+      "ok": true,
+      "detail": "delta 0.00e+00"
+    },
+    {
+      "check": "8-direction input mapping",
+      "ok": true,
+      "detail": "(-1,-1)->cos=1.00, (0,-1)->cos=1.00, (1,-1)->cos=1.00, (-1,0)->cos=1.00, (1,0)->cos=1.00, (-1,1)->cos=1.00, (0,1)->cos=1.00, (1,1)->cos=1.00"
+    },
+    {
+      "check": "camera-relative 90deg rotation",
+      "ok": true,
+      "detail": "cam0 vel=(0,106) cam90 vel=(108,-2)"
+    },
+    {
+      "check": "lands on terrain at spawn/all gates/finish",
+      "ok": true,
+      "detail": "worst |dz|=0.0"
+    }
+  ]
+}

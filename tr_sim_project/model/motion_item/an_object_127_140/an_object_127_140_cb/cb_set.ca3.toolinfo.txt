@@ -1,0 +1,12 @@
+[Part Folder]
+000_nude {
+cb_std.pt1
+cb_nude.pt1
+}
+∏∂√·¿⁄ {
+cb_topbody_008.pt1
+cb_accface_002.pt1
+cb_accehad_002.pt1
+}
+
+[Animation Folder]

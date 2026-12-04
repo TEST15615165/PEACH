@@ -1,0 +1,66 @@
+#
+# 맵 설정 파일.
+#
+
+# 맵타입
+type = DRHell
+
+# 맵번호.
+Number = 10-04
+
+# 바퀴수.
+NumLaps = 1
+
+# 난이도 (별1개 -> 10)
+difficulty = 120
+
+name = Step on Dr. Hell HARD
+shortname = Step on Dr. Hell (H)
+direction = horz
+start_direction = right
+
+# 맵선택UI에서 맵 소개
+<begin introduction>
+Avoid the falling obstacles and climb
+all the way up to 12th floor!
+Getting hit by larger objects may cause you
+to fall all the way back to the bottom!
+You can clear the map by reaching the top
+and stepping on Dr. Hell!
+<end>
+
+# 맵선택UI에서 맵선택 조건
+<begin warningMsg>
+<color=ffffff>Playable in Pro Channel
+(Item Mode OFF)</color>
+<end>
+
+onlyspeedmode = true
+
+# 질주 거리 계산용 비율 (기본 1.0, 값이 커질수록 질주 거리가 커진다.)
+racelengthmulti = 7.0
+
+<begin desc>
+Avoid the falling obstacles and climb
+all the way up to 12th floor!
+Getting hit by larger objects may cause you
+to fall all the way back to the bottom!
+You can clear the map by reaching the top
+and stepping on Dr. Hell!
+<end>
+
+# 타임어택 가능?
+EnableTimeAttack = true
+
+loadingguifilename = Loading_ment_Drhell
+
+# recordingenable = false
+
+<begin loadingment>
+Runners! This time I've prepared an even more special map.
+Dodge the rolling bombs and climb to the top of the tower.
+Watch out for the moving floors and the punches fired from the statues.
+But a Runner who made it this far can handle it, right? Good luck!
+<end>
+# 위치 저장 가능 맵
+returnpointenable = true
